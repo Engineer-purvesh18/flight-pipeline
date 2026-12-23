@@ -5,3 +5,9 @@
 ## 2026-12-22
 - Added `examples/20261222_flight_delay_summary.py`, a small self-contained Python utility that summarizes delayed flight events into simple counts and delay buckets.
 - This can serve as a lightweight processing example for the flight operations pipeline.
+
+
+## 2026-12-23
+- Added `examples/20261223_flight_status_breakdown.py`, a small dependency-free script that summarizes flight statuses and groups delayed flights into simple delay buckets.
+- This provides another lightweight processing example for the real-time flight operations pipeline.
+
