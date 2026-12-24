@@ -11,3 +11,8 @@
 - Added `examples/20261223_flight_status_breakdown.py`, a small dependency-free script that summarizes flight statuses and groups delayed flights into simple delay buckets.
 - This provides another lightweight processing example for the real-time flight operations pipeline.
 
+
+
+## 2026-12-24
+- Added `examples/20261224_route_delay_report.py`, a small dependency-free Python script that groups flight events by route and reports delay counts and rates.
+- This provides another lightweight analytics example for the real-time flight operations pipeline.
