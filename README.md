@@ -16,3 +16,9 @@
 ## 2026-12-24
 - Added `examples/20261224_route_delay_report.py`, a small dependency-free Python script that groups flight events by route and reports delay counts and rates.
 - This provides another lightweight analytics example for the real-time flight operations pipeline.
+
+
+## 2026-12-25
+- Added `examples/20261225_delay_alert_thresholds.py`, a small dependency-free Python script that flags flights whose delay exceeds a configurable threshold.
+- This provides a lightweight alerting example for the real-time flight operations pipeline.
+
