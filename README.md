@@ -22,3 +22,9 @@
 - Added `examples/20261225_delay_alert_thresholds.py`, a small dependency-free Python script that flags flights whose delay exceeds a configurable threshold.
 - This provides a lightweight alerting example for the real-time flight operations pipeline.
 
+
+
+## 2026-12-26
+- Added `examples/20261226_flight_on_time_rate.py`, a small dependency-free Python script that summarizes flight events into on-time and delayed counts plus simple rates.
+- This provides a lightweight operational KPI example for the real-time flight operations pipeline.
+
