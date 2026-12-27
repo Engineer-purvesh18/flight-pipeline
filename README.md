@@ -28,3 +28,8 @@
 - Added `examples/20261226_flight_on_time_rate.py`, a small dependency-free Python script that summarizes flight events into on-time and delayed counts plus simple rates.
 - This provides a lightweight operational KPI example for the real-time flight operations pipeline.
 
+
+
+## 2026-12-27
+- Added `examples/20261227_delay_heatmap.py`, a small dependency-free Python script that groups flight events by route and delay bucket.
+- This provides a compact heatmap-style summary example for the real-time flight operations pipeline.
