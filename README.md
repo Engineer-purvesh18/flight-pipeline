@@ -33,3 +33,9 @@
 ## 2026-12-27
 - Added `examples/20261227_delay_heatmap.py`, a small dependency-free Python script that groups flight events by route and delay bucket.
 - This provides a compact heatmap-style summary example for the real-time flight operations pipeline.
+
+
+## 2026-12-28
+- Added `examples/20261228_flight_route_kpis.py`, a small dependency-free script that groups flight events by route and computes basic KPI metrics.
+- This provides a lightweight route analytics example for the real-time flight operations pipeline.
+
