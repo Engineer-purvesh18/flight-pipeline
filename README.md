@@ -39,3 +39,9 @@
 - Added `examples/20261228_flight_route_kpis.py`, a small dependency-free script that groups flight events by route and computes basic KPI metrics.
 - This provides a lightweight route analytics example for the real-time flight operations pipeline.
 
+
+
+## 2026-12-29
+- Added `examples/20261229_flight_status_route_rollup.py`, a small dependency-free Python script that summarizes flight status counts by route and computes an on-time rate.
+- This provides a compact route rollup example for the real-time flight operations pipeline.
+
