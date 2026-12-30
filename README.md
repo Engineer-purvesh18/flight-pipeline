@@ -45,3 +45,9 @@
 - Added `examples/20261229_flight_status_route_rollup.py`, a small dependency-free Python script that summarizes flight status counts by route and computes an on-time rate.
 - This provides a compact route rollup example for the real-time flight operations pipeline.
 
+
+
+## 2026-12-30
+- Added `examples/20261230_delay_spike_detector.py`, a small dependency-free Python script that flags flight events whose delay exceeds a configurable threshold.
+- This provides a lightweight delay spike detection example for the real-time flight operations pipeline.
+
