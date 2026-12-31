@@ -51,3 +51,8 @@
 - Added `examples/20261230_delay_spike_detector.py`, a small dependency-free Python script that flags flight events whose delay exceeds a configurable threshold.
 - This provides a lightweight delay spike detection example for the real-time flight operations pipeline.
 
+
+
+## 2026-12-31
+- Added `examples/20261231_flight_route_delay_variance.py`, a small dependency-free Python script that groups flight events by route and computes mean delay, max delay, variance, and standard deviation.
+- This provides a lightweight route variability analytics example for the real-time flight operations pipeline.
