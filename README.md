@@ -56,3 +56,8 @@
 ## 2026-12-31
 - Added `examples/20261231_flight_route_delay_variance.py`, a small dependency-free Python script that groups flight events by route and computes mean delay, max delay, variance, and standard deviation.
 - This provides a lightweight route variability analytics example for the real-time flight operations pipeline.
+
+
+## 2027-01-01
+- Added `examples/20270101_route_capacity_check.py`, a small dependency-free Python script that groups flight events by route and flags routes with a high delayed-flight share.
+- This provides a lightweight capacity monitoring example for the real-time flight operations pipeline.
