@@ -61,3 +61,9 @@
 ## 2027-01-01
 - Added `examples/20270101_route_capacity_check.py`, a small dependency-free Python script that groups flight events by route and flags routes with a high delayed-flight share.
 - This provides a lightweight capacity monitoring example for the real-time flight operations pipeline.
+
+
+## 2027-01-02
+- Added `examples/20270102_delay_recovery_score.py`, a small dependency-free Python script that groups flight events into delay buckets and computes a simple recovery score.
+- This provides a lightweight operational resilience example for the real-time flight operations pipeline.
+
